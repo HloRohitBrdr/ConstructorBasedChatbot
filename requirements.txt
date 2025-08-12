@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+scikit-learn
+sentence-transformers
+numpy
+pandas
+sqlalchemy
+python-dotenv
